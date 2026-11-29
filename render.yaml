@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: belo-pulso-mesa
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: BELO_MODE
+        value: synthetic
+      - key: BELO_DEFAULT_TAG
+        value: $santi.latam
+      - key: OPENROUTER_MODEL
+        value: nvidia/nemotron-3.5-super-vl:free
+      - key: OPENROUTER_FALLBACK_MODELS
+        value: nvidia/nemotron-3.5-lightning:free,baidu/ernie-5.5-flash-preview:free,openrouter/free
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

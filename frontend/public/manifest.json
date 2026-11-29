@@ -1,0 +1,23 @@
+{
+  "name": "Belo Pulso + Mesa · Plata sin Fronteras",
+  "short_name": "Belo Pulso",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090912",
+  "theme_color": "#6C4BFF",
+  "description": "Escudo pre-firma Pix/QR en 2 velocidades y bolsillos compartidos 0% fee para Latinoamérica.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
